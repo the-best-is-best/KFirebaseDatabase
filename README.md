@@ -23,7 +23,7 @@ KFirebaseDatabase is available on `mavenCentral()`.
 ## Installation
 
 ```kotlin
-implementation("io.github.the-best-is-best:kfirebase-database:1.1.0")
+implementation("io.github.the-best-is-best:kfirebase-database:2.0.0")
 ```
 
 ### iOS (Using Swift Package Manager - SPM)
