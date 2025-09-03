@@ -1,0 +1,3 @@
+language = Objective-C
+package = "io.github.native.kfirebase_database"
+headers = /Users/michelleraouf/Desktop/kmm/KFirebaseDatabaseApp/KFirebaseDatabase/src/interop/libs/FIRDatabase.h
